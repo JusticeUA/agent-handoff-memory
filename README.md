@@ -1,5 +1,7 @@
 # agent-handoff-memory
 
+[![ci](https://github.com/JusticeUA/agent-handoff-memory/actions/workflows/ci.yml/badge.svg)](https://github.com/JusticeUA/agent-handoff-memory/actions/workflows/ci.yml)
+
 An MCP server that gives several agents one shared, versioned memory - and an
 explicit **handoff packet**, so the next session starts where the last one
 stopped instead of re-deriving it.
