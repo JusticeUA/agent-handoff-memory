@@ -1,0 +1,26 @@
+[
+  {
+    "id": "482",
+    "title": "Scrape 40 supplier catalogues into one product feed",
+    "budget_usd": 900,
+    "stack": ["python", "playwright", "postgres"],
+    "posted_hours_ago": 3,
+    "applicants": 4
+  },
+  {
+    "id": "517",
+    "title": "Fix broken pagination in an existing crawler",
+    "budget_usd": 150,
+    "stack": ["node", "cheerio"],
+    "posted_hours_ago": 26,
+    "applicants": 41
+  },
+  {
+    "id": "553",
+    "title": "Daily price monitor with alerting",
+    "budget_usd": 600,
+    "stack": ["node", "sqlite", "cron"],
+    "posted_hours_ago": 1,
+    "applicants": 2
+  }
+]

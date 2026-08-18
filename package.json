@@ -1,0 +1,48 @@
+{
+  "name": "agent-handoff-memory",
+  "version": "0.1.0",
+  "description": "MCP server that gives several agents one shared, versioned memory \u2014 plus an explicit handoff packet so the next session starts where the last one stopped.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "agent-memory",
+    "handoff",
+    "sqlite",
+    "amfs",
+    "senselab"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "bin": {
+    "agent-handoff-memory": "dist/src/server.js"
+  },
+  "files": [
+    "dist/src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "start": "node dist/src/server.js",
+    "test": "npm run build && node --test \"dist/test/**/*.test.js\"",
+    "demo": "npm run build && node dist/demo/run-demo.js",
+    "demo:scout": "node dist/demo/scout.js",
+    "demo:executor": "node dist/demo/executor.js",
+    "demo:amfs": "npm run build && node dist/demo/amfs-bridge.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^3.25.0"
+  },
+  "optionalDependencies": {
+    "@senselab-ai/amfs": "^0.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
